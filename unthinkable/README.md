@@ -38,5 +38,5 @@ Smart Resume Screener is a lightweight web application that allows recruiters to
 - `server/services/matcher.js` - Groq AI screening & evaluation coordinator
 - `server/prompts/promptTemplates.js` - Versioned LLM prompts
 - `public/index.html` - Premium responsive Tailwind dashboard UI
-- `public/app.js` - Frontend logic, file uploads, and results rendering
+- `public/app.js` - Frontend logic, file uploads and results rendering
 - `sample-data/` - Pre-seeded JDs and resumes (TXT, PDF) for demoing
