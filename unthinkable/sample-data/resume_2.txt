@@ -1,0 +1,23 @@
+Sophia UI
+Email: sophia.ui@example.com
+Phone: 202-555-0143
+Address: Boston, MA
+
+Professional Summary:
+Creative Frontend Developer with 2 years of experience specializing in UI/UX design, React, and interactive web elements.
+
+Skills:
+HTML5, CSS3, TailwindCSS, JavaScript, React, Redux, Figma, UI/UX Design, REST APIs, Jest.
+
+Work Experience:
+Junior UI Developer | Pixel Perfect Agency (2024 - Present)
+- Crafted responsive web pages using React and TailwindCSS.
+- Translated high-fidelity Figma designs into pixel-perfect modular components.
+- Integrated REST APIs with React application state.
+
+Frontend Intern | WebStart Co. (2023 - 2024)
+- Developed responsive HTML landing pages and worked with CSS animations.
+- Tested UI components using Jest.
+
+Education:
+Associate Degree in Web Design | Boston Community College (2021 - 2023)

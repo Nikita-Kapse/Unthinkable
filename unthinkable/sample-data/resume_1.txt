@@ -1,0 +1,24 @@
+Alex Coder
+Email: alex.coder@gmail.com
+Phone: +1 555-019-2834
+Address: Seattle, WA
+
+Professional Summary:
+Passionate Software Engineer with 6 years of experience in backend development. Expert in building highly optimized microservices, REST APIs, and database schemas.
+
+Skills:
+JavaScript, TypeScript, Node.js, Express, SQL, PostgreSQL, Docker, AWS, Git, Unit Testing, CI/CD.
+
+Work Experience:
+Lead Backend Engineer | TechCorp (2022 - Present)
+- Designed and built Node.js microservices serving 10M+ daily active users.
+- Optimized database SQL queries and indexing, reducing latency by 35%.
+- Maintained CI/CD pipelines and deployed Dockerized services to AWS ECS.
+
+Software Developer | DevFlow Studio (2020 - 2022)
+- Built RESTful APIs using Express and Node.js.
+- Designed schema migrations and managed PostgreSQL instances.
+- Collaborated with frontend engineers using React to implement core dashboard features.
+
+Education:
+Bachelor of Science in Computer Science | University of Washington (2016 - 2020)

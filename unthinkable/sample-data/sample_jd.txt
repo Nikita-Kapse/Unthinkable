@@ -1,0 +1,16 @@
+We are looking for a Senior Backend Engineer to join our engineering team. You will be responsible for designing and building microservices, optimization, and maintaining database infrastructure.
+
+Key Responsibilities:
+- Design, build, and maintain REST APIs using Node.js and Express.
+- Work closely with database systems (SQL, PostgreSQL, or SQLite) to optimize query performance and write migrations.
+- Design resilient and scalable system architectures.
+- Collaborate with frontend developers to integrate APIs into customer-facing applications.
+- Participate in code reviews and advocate for engineering best practices.
+
+Qualifications and Skills:
+- 5+ years of software engineering experience focusing on backend technologies.
+- Excellent proficiency in JavaScript/TypeScript and Node.js.
+- Strong knowledge of relational database design, indexing, and SQL queries.
+- Familiarity with CI/CD pipelines, Docker, and AWS cloud infrastructure.
+- Bachelor's or Master's degree in Computer Science, Software Engineering, or equivalent experience.
+- Excellent communication and collaboration skills.
